@@ -1,1 +1,1 @@
-Welcome to the zoomgamescripts wiki!
+nothing here go to next page for the zoom games wiki thank you
