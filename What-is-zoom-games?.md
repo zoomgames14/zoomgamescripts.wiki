@@ -1,4 +1,4 @@
-### **Welcome to the zoomgamescripts wiki!**
+### **Welcome to the zoom games wiki!**
 
 1. **what is zoom games about?**
 
